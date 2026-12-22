@@ -1,12 +1,48 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FORCON</title>
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbx27p8czeZzpMRMcBjHTRFQnH-GwfUPNa_PD53rB4moP4z9A4flZ8suOGM3j2YvM-aHfA/exec">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>forcon-sby</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" type="image/x-icon">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      font-family: sans-serif;
+    }
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .loader {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.2rem;
+      color: #666;
+      z-index: 10;
+    }
+  </style>
 </head>
 <body>
-  <p>Membuka FORCON... <a href="https://script.google.com/macros/s/AKfycbx27p8czeZzpMRMcBjHTRFQnH-GwfUPNa_PD53rB4moP4z9A4flZ8suOGM3j2YvM-aHfA/exec">Klik di sini jika tidak terbuka</a></p>
+  <div class="iframe-container">
+    <div class="loader" id="loader">Loading app...</div>
+    <iframe 
+      src="https://script.google.com/macros/s/AKfycbw1nCmBWaDYf2cUOR1JM4hjJ_AKwrrqUk2BpaKAXUBCttQlDm5RaaW9FQH7iSMtPHsobw/exec" 
+      title="forcon-sby"
+      onload="document.getElementById('loader').style.display='none';"
+      allowfullscreen>
+    </iframe>
+  </div>
 </body>
 </html>
